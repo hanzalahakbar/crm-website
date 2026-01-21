@@ -1,0 +1,6 @@
+export { default as Dashboard } from './Dashboard'
+export { default as Contacts } from './Contacts'
+export { default as Deals } from './Deals'
+export { default as Pipeline } from './Pipeline'
+export { default as Reports } from './Reports'
+export { default as Settings } from './Settings'
